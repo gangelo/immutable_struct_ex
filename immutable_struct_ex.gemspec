@@ -11,25 +11,18 @@ Gem::Specification.new do |spec|
   spec.email         = ['public.gma@gmail.com']
 
   spec.summary       = 'Creates an immutable struct in one step.'
-  spec.description   = 'Creates an immutable struct in one step.'
+  spec.description   = 'Creates and initializes Ruby Struct records in one step, ' \
+    'with protected field writers, shallow values, and Hash/Struct comparison.'
   spec.homepage      = 'https://github.com/gangelo/immutable_struct_ex'
   spec.license       = 'MIT'
-  spec.required_ruby_version = Gem::Requirement.new(">= 3.0.1", "< 4.0")
-
-  # Prevent pushing this gem to RubyGems.org. To allow pushes either set the 'allowed_push_host'
-  # to allow pushing to a single host or delete this section to allow pushing to any host.
-  # if spec.respond_to?(:metadata)
-  #   spec.metadata['allowed_push_host'] = "TODO: Set to 'http://mygemserver.com'"
-  # else
-  #   raise 'RubyGems 2.0 or newer is required to protect against ' \
-  #     'public gem pushes.'
-  # end
-
-  spec.files = `git ls-files -z`.split("\x0").reject do |f|
-    f.match(%r{^(test|spec|features)/})
-  end
-  spec.bindir        = 'exe'
-  spec.executables   = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
+  spec.required_ruby_version = Gem::Requirement.new('>= 3.3', '< 4.1')
+  spec.metadata = {
+    'source_code_uri' => spec.homepage,
+    'changelog_uri' => "#{spec.homepage}/blob/main/CHANGELOG.md",
+    'bug_tracker_uri' => "#{spec.homepage}/issues",
+    'rubygems_mfa_required' => 'true'
+  }
+  spec.files = Dir['lib/**/*.rb', 'README.md', 'CHANGELOG.md', 'LICENSE.txt', 'CODE_OF_CONDUCT.md'].sort
   spec.require_paths = ['lib']
 
   spec.post_install_message = <<~POST_INSTALL

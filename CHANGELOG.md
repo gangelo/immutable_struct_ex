@@ -1,3 +1,36 @@
+### [2.0.0] 2026-12-12
+
+Breaking changes
+
+- Require Ruby >= 3.3 and < 4.1; drop support for Ruby 3.0, 3.1, and 3.2.
+
+Fixes
+
+- Construct anonymous records from String keys without creating Struct constants.
+- Support fields that shadow construction helpers such as members, instance_eval,
+  extend, and singleton_class.
+- Preserve writer protection and Hash/Struct comparison when duplicating records.
+- Correct the distinct-key fixtures in comparison tests.
+
+Changes
+
+- Develop on Ruby 4.0.10 and test Ruby 3.3, 3.4, and 4.0 across current Linux,
+  macOS, and Windows runners; retire the obsolete Travis configuration.
+- Update development dependencies and address dependency advisories; remove SimpleCov.
+- Add dependency auditing, code-smell analysis, API documentation validation, and
+  explicit package checks to CI.
+- Restrict the gem to its library and public documentation and require RubyGems MFA.
+- Document shallow writer protection, copy behavior, String keys, extension contracts,
+  development checks, configuration use cases, performance tradeoffs, and the
+  approved release/tagging procedure.
+
+### [1.0.11] 2024-08-03
+
+Changes
+
+- Update ruby gems.
+- Update rexml gem to fix CVE.
+
 ### [1.0.10] 2024-02-19
 
 Changes
