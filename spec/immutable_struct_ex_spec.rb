@@ -77,7 +77,7 @@ RSpec.describe ImmutableStructEx, type: :module do
 
       context 'when the hash equivalent is not ==' do
         context 'when the keys are different' do
-          let(:not_equal_hash) { { unequal: :value1, unequal: :value2 } }
+          let(:not_equal_hash) { { other1: :value1, other2: :value2 } }
 
           it 'returns false' do
             expect(subject == not_equal_hash).to eq false
@@ -108,7 +108,7 @@ RSpec.describe ImmutableStructEx, type: :module do
       context 'when the Struct equivalent is not ==' do
         context 'when the keys are different' do
           let(:not_equal_struct) do
-            not_equal_hash = { unequal: :value1, unequal: :value2 }
+            not_equal_hash = { other1: :value1, other2: :value2 }
             Struct.new(*not_equal_hash.keys, keyword_init: true).new(**not_equal_hash)
           end
 
