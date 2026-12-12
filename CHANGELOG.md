@@ -1,5 +1,12 @@
 ### [2.0.0] 2026-12-12
 
+Release
+
+- Published [immutable_struct_ex 2.0.0](https://rubygems.org/gems/immutable_struct_ex/versions/2.0.0).
+- Tagged [v2.0.0](https://github.com/gangelo/immutable_struct_ex/tree/v2.0.0) at commit
+  [b61486f21092bb430ca77d9ecaa352779e598590](https://github.com/gangelo/immutable_struct_ex/commit/b61486f21092bb430ca77d9ecaa352779e598590).
+- Verified package SHA-256: `c0c1fccb522a4e07e46e983d73911bb8efde5f92b0e21c233796e739d9202367`.
+
 Breaking changes
 
 - Require Ruby >= 3.3 and < 4.1; drop support for Ruby 3.0, 3.1, and 3.2.
